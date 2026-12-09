@@ -8,7 +8,7 @@ const FeaturedWorks = async () => {
         return new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()
     }).slice(0,3)
   return (
-        <section className="bg-[#FCFCFA] py-20 md:py-28">
+        <section className="bg-[#FCFCFA] py-20 md:pt-28 pb-0">
       <div className="mx-auto max-w-[1260px] px-6">
         <div className="mb-12 flex items-end justify-between">
           <h2 className="text-4xl font-medium tracking-tight">

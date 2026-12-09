@@ -1,29 +1,31 @@
 import fetchArticleList from '@/lib/api/fetchArticleList'
-import React from 'react'
+import ArticleCard from './ArticleCard'
+import { Article } from '@/types/articles'
 
 const ArticleList = async () => {
         const articles = await fetchArticleList()
-  return (
-        <main>
-        {
-            articles.map((item) => (
-                                <article key={item.id}>
-                    <h2>{item.title}</h2>
-                    <p>{item.description}</p>
-                    <p>
-                        {item.categories.map(category => category.name).join(", ")}
-                    </p>
-                    {item.thumbnail && (
-                        <img
-                            src={item.thumbnail.url}
-                            alt={item.title}
-                        />
-                    )}
-                </article>
-            ))
-        }
 
-    </main>
+        const sortedArticles = [...articles].sort((a,b) => {
+            return new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()
+        })
+
+        if(sortedArticles.length === 0){
+            return(
+                <div className="py-16 text-[#677078]">
+                    現在、公開中の記事はありません
+                </div>
+            )
+        }
+  return (
+    <div className="">
+        {
+            sortedArticles.map((item:Article) => {
+                return(
+                    <ArticleCard key={item.id} article={item} />
+                )
+            })
+        }
+    </div>
   )
 }
 

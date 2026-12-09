@@ -42,7 +42,6 @@ const Hero = () => {
           </div>
         </div>
 
-        {/* メインビジュアル */}
         <div className="relative min-h-[300px] overflow-hidden sm:min-h-[420px] lg:min-h-[610px]">
           <Image
             src="/images/hero.png"
