@@ -1,8 +1,11 @@
 import AboutPage from "@/components/about/AboutPage"
+import { Suspense } from "react"
 
 const page = () => {
   return (
-    <AboutPage />
+    <Suspense>
+      <AboutPage />
+    </Suspense>
   )
 }
 

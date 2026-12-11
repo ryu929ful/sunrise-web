@@ -16,7 +16,7 @@ const latestArticles = [...articles]
     .slice(0, 3);
 
   return (
-    <section className="bg-[#FCFCFA] py-20 md:py-28">
+    <section className="bg-[#FCFCFA] py-20 md:py-28" style={{paddingBottom:0}}>
     <div className="mx-auto max-w-[1260px] px-6">
         {/* 見出し */}
         <div className="mb-12 flex items-end justify-between gap-6">

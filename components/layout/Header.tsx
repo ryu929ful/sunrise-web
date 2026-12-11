@@ -19,7 +19,7 @@ const Header = () => {
     }
   return (
             <header className="border-b border-gray-200 bg-white">
-            <div className="mx-auto flex h-[90px] max-w-[1260px] items-center justify-between px-6 lg:px-0">
+            <div className="mx-auto flex h-[90px] max-w-[1260px] items-center justify-between px-6">
                 <Link
                     href="/"
                     className="text-[26px] font-bold tracking-tight"

@@ -1,3 +1,4 @@
+import AboutHomePage from "@/components/about/AboutHomePage";
 import LatestArticles from "@/components/articles/LatestArticles";
 import Hero from "@/components/home/Hero";
 import FeaturedWorks from "@/components/works/FeaturedWorks";
@@ -14,6 +15,7 @@ export default function Home() {
     <Suspense>
       <LatestArticles />
     </Suspense>
+    <AboutHomePage />
     </>
   );
 }

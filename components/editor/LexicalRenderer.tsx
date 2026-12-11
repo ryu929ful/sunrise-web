@@ -10,6 +10,10 @@ import { HeadingNode, QuoteNode } from "@lexical/rich-text";
 import { ListNode, ListItemNode } from "@lexical/list";
 import { LinkNode, AutoLinkNode } from "@lexical/link";
 import { defineExtension } from "lexical";
+import {
+  CodeNode,
+  CodeHighlightNode,
+} from "@lexical/code";
 
 type Props = {
   content: string;
@@ -20,6 +24,7 @@ const LexicalRenderer = ({content}:Props) => {
         editable: false,
         $initialEditorState: content || undefined,
         theme: {
+          code: "editor-code",
         paragraph: "mb-5 leading-8",
         heading: {
             h1: "mb-8 text-4xl font-bold",
@@ -47,6 +52,8 @@ const LexicalRenderer = ({content}:Props) => {
         ListItemNode,
         LinkNode,
         AutoLinkNode,
+        CodeNode,
+        CodeHighlightNode,
     ],
     onError(error: Error) {
         console.error("Lexical rendering error:", error);

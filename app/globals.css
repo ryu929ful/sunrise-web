@@ -1,1 +1,16 @@
 @import "tailwindcss";
+
+.lexical-content .editor-code {
+  display: block;
+  background: #111827;
+  color: #e5e7eb;
+  padding: 20px;
+  border-radius: 8px;
+  font-family: Consolas, Monaco, monospace;
+  font-size: 14px;
+  line-height: 1.7;
+  white-space: pre;
+  overflow-x: auto;
+  margin: 16px 0;
+  tab-size: 2;
+}
