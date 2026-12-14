@@ -36,7 +36,7 @@ const WorkCard = ({ work }: Props) => {
           {work.title}
         </h3>
 
-        <p className="mt-2 text-sm leading-6 text-[#677078]">
+        <p className="whitespace-pre-line mt-2 text-sm leading-6 text-[#677078]">
           {work.description}
         </p>
       </div>

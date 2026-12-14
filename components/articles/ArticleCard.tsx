@@ -38,7 +38,7 @@ const ArticleCard = ({article}:Props) => {
             {article.title}
         </h2>
 
-        <p className="mt-2 text-sm leading-7 text-[#677078]">
+        <p className="whitespace-pre-line mt-2 text-sm leading-7 text-[#677078]">
             {article.description}
         </p>
         </div>

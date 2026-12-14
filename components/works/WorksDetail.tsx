@@ -27,7 +27,7 @@ const WorksDetail = async ({params}:Props) => {
             {work.title}
         </h1>
 
-        <p className="mt-6 text-lg leading-8 text-[#677078]">
+        <p className="whitespace-pre-line mt-6 text-lg leading-8 text-[#677078]">
             {work.description}
         </p>
         </header>

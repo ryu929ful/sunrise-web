@@ -48,7 +48,9 @@ const ArticleDetail = async ({params}:Props) => {
           {article.title}
         </h1>
 
-        <p className="mt-8 text-base leading-8 text-[#677078] md:text-xl">
+        <p style={{
+          whiteSpace:"pre-line"
+        }} className="whitespace-pre-line mt-8 text-base leading-8 text-[#677078] md:text-xl">
           {article.description}
         </p>
 
