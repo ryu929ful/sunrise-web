@@ -14,6 +14,7 @@ import {
   CodeNode,
   CodeHighlightNode,
 } from "@lexical/code";
+import { ImageViewerExtension } from "./extensions/ImageViewerExtension";
 
 type Props = {
   content: string;
@@ -45,6 +46,9 @@ const LexicalRenderer = ({content}:Props) => {
         quote: "my-8 border-l-4 border-gray-300 pl-5 italic",
         link: "text-blue-600 underline underline-offset-4",
     },
+          dependencies: [
+        ImageViewerExtension,
+      ],
     nodes: [
         HeadingNode,
         QuoteNode,
