@@ -2,7 +2,7 @@ import { cacheLife } from "next/cache";
 
 const fetchSettings = async () => {
     "use cache";
-cacheLife("hours");
+cacheLife("minutes");
     try{
         const response = await fetch(`${process.env.CMS_API_URL}/api/public/settings`)
         if(!response){
