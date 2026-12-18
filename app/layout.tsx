@@ -5,10 +5,6 @@ import Footer from "@/components/layout/Footer";
 import { Suspense } from "react";
 import fetchSettings from "@/lib/api/fetchSettings";
 
-// export const metadata: Metadata = {
-//   title: "SUNRISE",
-//   description: "",
-// };
 
 export const generateMetadata = async ():Promise<Metadata> => {
   const settings = await fetchSettings()

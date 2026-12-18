@@ -1,7 +1,7 @@
 
 const fetchSettings = async () => {
     try{
-        const response = await fetch(`${process.env.CMS_API_URL}/api/public/technologies`)
+        const response = await fetch(`${process.env.CMS_API_URL}/api/public/settings`)
         if(!response){
             throw new Error("サイト設定情報の取得に失敗しました")
         }
