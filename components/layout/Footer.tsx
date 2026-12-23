@@ -19,7 +19,7 @@ const Footer = () => {
                     <Link href="/works">Works</Link>
                     <Link href="/articles">Articles</Link>
                     <Link href="/about">About</Link>
-                    <Link href="/contact">Contact</Link>
+                    <Link href="/notice">Notice</Link>
                 </nav>
             </div>
         </footer>

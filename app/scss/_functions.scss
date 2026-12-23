@@ -1,0 +1,20 @@
+@use "sass:math";
+
+// PCデザイン幅
+$pc-width: 1440;
+
+// SPデザイン幅
+$sp-width: 375;
+
+// PC: 1440px以上で固定
+@function vw($px) {
+  @return min(
+    #{math.div($px, $pc-width) * 100}vw,
+    #{$px}px
+  );
+}
+
+// SP: 375px基準
+@function spvw($px) {
+  @return math.div($px, $sp-width) * 100vw;
+}

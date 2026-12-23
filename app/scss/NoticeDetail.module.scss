@@ -1,0 +1,274 @@
+
+@use "../scss/functions" as *;
+
+.mv {
+  width: 100%;
+  height: vw(225);
+  background-color: #f2f4fa;
+  background-image: url("/images/notice_mv.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+
+  &Inner {
+    width: vw(1260);
+    margin: 0 auto;
+  }
+
+  &Label {
+    display: block;
+    color: #6754d9;
+    font-size: vw(15);
+    font-weight: 700;
+    margin-bottom: vw(24);
+  }
+
+  &Title {
+    font-size: vw(42);
+    color: #15213a;
+    font-weight: 700;
+    margin: 0;
+  }
+}
+
+.detail {
+  padding: vw(40) 0 vw(120);
+  color: #192640;
+
+  &Inner {
+    width: vw(1156);
+    margin: 0 auto;
+  }
+
+  .breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: vw(12);
+    font-size: vw(13);
+    line-height: 1.8;
+    color: #6d7a90;
+    margin-bottom: vw(72);
+
+    a {
+      color: inherit;
+      text-decoration: none;
+
+      &:hover {
+        color: #6754d9;
+      }
+    }
+  }
+
+  .backLink {
+    display: inline-block;
+    color: #6754d9;
+    font-size: vw(15);
+    text-decoration: none;
+    margin-bottom: vw(55);
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  &Header {
+    padding-bottom: vw(40);
+    border-bottom: 1px solid #e4e8f0;
+  }
+
+  &Meta {
+    display: flex;
+    align-items: center;
+    gap: vw(22);
+    font-size: vw(16);
+    color: #6d7a90;
+    margin-bottom: vw(38);
+  }
+
+  &Categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: vw(8);
+  }
+
+  &Category {
+    display: inline-block;
+    padding: vw(7) vw(15);
+    border-radius: vw(20);
+    background-color: #e9f0ff;
+    color: #3457ab;
+    font-size: vw(13);
+    font-weight: 600;
+  }
+
+  &Title {
+    font-size: vw(36);
+    font-weight: 700;
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  &Content {
+    padding-top: vw(60);
+  }
+
+  &Section {
+    padding: vw(45) vw(24);
+    border-bottom: 1px solid #e4e8f0;
+
+    &:first-child {
+      padding-top: 0;
+    }
+  }
+
+  &Heading {
+    position: relative;
+    font-size: vw(24);
+    line-height: 1.5;
+    font-weight: 700;
+    padding-left: vw(23);
+    margin: 0 0 vw(28);
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: vw(4);
+      left: 0;
+      width: vw(5);
+      height: vw(30);
+      border-radius: vw(3);
+      background-color: #6754d9;
+    }
+  }
+
+  &Body {
+    font-size: vw(17);
+    line-height: 2;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    margin: 0;
+  }
+
+  &Button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: vw(250);
+    min-height: vw(54);
+    padding: vw(12) vw(25);
+    margin-top: vw(60);
+    border-radius: vw(9);
+    background-color: #15213a;
+    color: #fff;
+    font-size: vw(16);
+    font-weight: 700;
+    text-decoration: none;
+    transition: opacity 0.2s;
+
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .mv {
+    height: spvw(210);
+
+    &Inner {
+      width: calc(100% - 40px);
+    }
+
+    &Label {
+      font-size: spvw(12);
+      margin-bottom: spvw(14);
+    }
+
+    &Title {
+      font-size: spvw(30);
+    }
+  }
+
+  .detail {
+    padding: spvw(24) 0 spvw(75);
+
+    &Inner {
+      width: calc(100% - 40px);
+    }
+
+    .breadcrumb {
+      gap: spvw(8);
+      font-size: spvw(11);
+      margin-bottom: spvw(42);
+    }
+
+    .backLink {
+      font-size: spvw(13);
+      margin-bottom: spvw(42);
+    }
+
+    &Header {
+      padding-bottom: spvw(28);
+    }
+
+    &Meta {
+      gap: spvw(12);
+      font-size: spvw(13);
+      margin-bottom: spvw(22);
+    }
+
+    &Categories {
+      gap: spvw(5);
+    }
+
+    &Category {
+      font-size: spvw(11);
+      padding: spvw(5) spvw(10);
+    }
+
+    &Title {
+      font-size: spvw(25);
+    }
+
+    &Content {
+      padding-top: spvw(35);
+    }
+
+    &Section {
+      padding: spvw(30) 0;
+
+      &:first-child {
+        padding-top: 0;
+      }
+    }
+
+    &Heading {
+      font-size: spvw(19);
+      padding-left: spvw(15);
+      margin-bottom: spvw(20);
+
+      &::before {
+        top: spvw(4);
+        width: spvw(4);
+        height: spvw(25);
+        border-radius: spvw(2);
+      }
+    }
+
+    &Body {
+      font-size: spvw(14);
+      line-height: 1.9;
+    }
+
+    &Button {
+      width: 100%;
+      min-height: spvw(50);
+      font-size: spvw(14);
+      margin-top: spvw(45);
+      padding: spvw(12);
+      border-radius: spvw(8);
+    }
+  }
+}

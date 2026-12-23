@@ -1,0 +1,220 @@
+@use "../scss/functions" as *;
+
+    .mv {
+    width: 100%;
+    height: vw(290);
+    background-image: url("/images/notice_mv.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    &Inner {
+        width: vw(1260);
+        height: 100%;
+        margin: 0 auto;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    &Label {
+        font-size: vw(16);
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        color: #15213a;
+        margin-bottom: vw(20);
+    }
+
+    &Title {
+        font-size: vw(48);
+        font-weight: 700;
+        line-height: 1.4;
+        color: #15213a;
+        margin: 0;
+    }
+
+    &Text {
+        font-size: vw(16);
+        margin-top: vw(24);
+        color: #344054;
+    }
+    }
+
+    @media (max-width: 767px) {
+    .mv {
+        height: spvw(240);
+
+        &Inner {
+        width: calc(100% - 40px);
+        }
+
+        &Label {
+        font-size: spvw(12);
+        margin-bottom: spvw(12);
+        }
+
+        &Title {
+        font-size: spvw(32);
+        }
+
+        &Text {
+        font-size: spvw(13);
+        line-height: 1.8;
+        margin-top: spvw(16);
+        }
+    }
+    }
+    .notice {
+    width: vw(1260);
+    margin: 0 auto;
+    padding: vw(70) 0 vw(100);
+
+    &Header {
+        margin-bottom: vw(45);
+    }
+
+    &Label {
+        display: block;
+        font-size: vw(13);
+        font-weight: 700;
+        color: #6754d9;
+        letter-spacing: 0.1em;
+        margin-bottom: vw(12);
+    }
+
+    &Title {
+        font-size: vw(28);
+        font-weight: 700;
+        color: #15213a;
+        margin: 0;
+    }
+
+    &List {
+        border-top: 1px solid #e4e8f0;
+    }
+
+    &Item {
+        display: flex;
+        align-items: center;
+        gap: vw(30);
+
+        min-height: vw(94);
+        padding: vw(20) vw(5);
+        border-bottom: 1px solid #e4e8f0;
+        text-decoration: none;
+        color: inherit;
+
+        transition: background-color 0.2s;
+
+        &:hover {
+        background-color: #f6f7fb;
+        }
+    }
+
+    &Date {
+        width: vw(115);
+        flex-shrink: 0;
+        font-size: vw(15);
+        font-weight: 500;
+        color: #344054;
+    }
+
+    &Categories {
+        width: vw(150);
+        flex-shrink: 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: vw(5);
+    }
+
+    &Category {
+        display: inline-block;
+        padding: vw(6) vw(12);
+        border-radius: vw(20);
+        background-color: #e9f0ff;
+        color: #3457ab;
+        font-size: vw(12);
+        font-weight: 600;
+    }
+
+    &ItemTitle {
+        flex: 1;
+        min-width: 0;
+        font-size: vw(18);
+        line-height: 1.6;
+        font-weight: 600;
+        margin: 0;
+        color: #192640;
+    }
+
+    &Arrow {
+        margin-left: auto;
+        font-size: vw(24);
+        color: #15213a;
+        transition: transform 0.2s;
+    }
+
+    &Item:hover &Arrow {
+        transform: translateX(5px);
+    }
+    }
+
+    // スマホ
+    @media (max-width: 767px) {
+    .notice {
+        width: calc(100% - 40px);
+        padding: spvw(50) 0 spvw(70);
+
+        &Header {
+        margin-bottom: spvw(25);
+        }
+
+        &Label {
+        font-size: spvw(12);
+        margin-bottom: spvw(10);
+        }
+
+        &Title {
+        font-size: spvw(24);
+        }
+
+        &Item {
+        position: relative;
+        display: flex;
+        flex-wrap: wrap;
+        column-gap: spvw(12);
+        row-gap: spvw(12);
+        padding: spvw(22) 0;
+        }
+
+        &Date {
+        width: auto;
+        font-size: spvw(13);
+        }
+
+        &Categories {
+        width: auto;
+        gap: spvw(4);
+        }
+
+        &Category {
+        font-size: spvw(11);
+        padding: spvw(4) spvw(9);
+        border-radius: spvw(12);
+        }
+
+        &ItemTitle {
+        flex: 0 0 100%;
+        font-size: spvw(15);
+        padding-right: spvw(25);
+        }
+
+        &Arrow {
+        position: absolute;
+        right: 0;
+        bottom: spvw(22);
+        font-size: spvw(18);
+        }
+    }
+    }

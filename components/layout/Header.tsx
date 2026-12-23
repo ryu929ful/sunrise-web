@@ -9,6 +9,7 @@ const Header = () => {
         {label:"Works",href:"/works"},
         {label:"Articles",href:"/articles"},
         {label:"About",href:"/about"},
+        {label:"Notice",href:"/notice"},
     ]
     const pathname = usePathname()
     const [isOpen,setIsOpen] = useState<boolean>(false)
